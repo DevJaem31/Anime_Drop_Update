@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anime Upcoming Episode Tracker</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="bg"></div>
+
+    <div class="container">
+      <header>
+        <h1>Anime Tracker</h1>
+        <div class="live-badge" id="liveBadge">LIVE</div>
+        <p>Live airing schedule powered by AniList</p>
+      </header>
+
+      <div class="filters">
+        <select id="genreFilter">
+          <option value="ALL">All Genres</option>
+        </select>
+
+        <select id="animeSelect">
+          <option value="">Select Anime</option>
+        </select>
+      </div>
+
+      <div class="card">
+        <img id="poster" />
+
+        <div class="content">
+          <div class="countdown" id="countdown">--:--:--:--</div>
+          <div class="info" id="info">Loading...</div>
+        </div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
